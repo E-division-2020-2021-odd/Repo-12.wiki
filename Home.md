@@ -27,4 +27,18 @@ Ventilator capacity is improving in countries that can afford to make non-emerge
 This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu bag, which when combined with a PEEP valve will meet most of the NHS requirements for COVID-19 ventilation treatment.
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/F8VUOJ4K8G23X31.jpg?raw=true)
 
+## Operational features of this device:
+1.	Pressure control ventilation (PCV). With a software change it is capable of VCV (Volume Control Ventilation), PRVC (Pressure Regulated Volume 
+         Control) and likely adaptive mode (where each breath is triggered by the patient)
+2.	A user interface consisting of LCD screen and buttons (details are described in the "performance section")
+3.	A battery backup (approx. 45min run time)
+4.	Back up manual ventilation is possible in seconds - opening the lid of the device exposes the BVM and prevents motorised arm from pressing on 
+         the bag
+5.	Alarm states including; upper and lower tidal volume alarm, main power disconnect (details are described in the "performance section")
 
+## Sensing capability:
+•	Airway pressure
+•	Airway flow rate (and breath volume)
+•	Motor current (used to sense mechanical end stops)
+•	Main DC supply voltage sense to detect supply failure
+                                                                   
