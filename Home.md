@@ -37,8 +37,8 @@ This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu ba
 5.	Alarm states including; upper and lower tidal volume alarm, main power disconnect (details are described in the "performance section")
 
 ## Sensing capability:
-•	Airway pressure
-•	Airway flow rate (and breath volume)
-•	Motor current (used to sense mechanical end stops)
-•	Main DC supply voltage sense to detect supply failure
+1	Airway pressure.
+2	Airway flow rate (and breath volume).
+3	Motor current (used to sense mechanical end stops).
+4	Main DC supply voltage sense to detect supply failure.
                                                                    
