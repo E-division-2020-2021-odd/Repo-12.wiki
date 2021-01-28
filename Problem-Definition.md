@@ -20,3 +20,26 @@ COVID Pandemic has created an unprecedented need for ventilators across the glob
 |11| should it have the indications of the process?| Yes| function|
 |12| should it display the pressure rating?| Yes| function|
 |13| should there be any variation in speed of pumping?| Yes| function|
+
+## Basic survey and requirements:
+|Si.no| Observation from lit survey| requirements|
+|-----|----------------------------|-------------|
+|1| weight of the machine| minimum weight and easily transportable| 
+|2| cost| built within the budget and affordable|
+|3| operation| with reduced noise and easily operated|
+|4| materials to be used| mask and ambu bag should be comfortable, hygienic and safe to use|
+|5| availability of parts| parts should be easily available|
+
+## Identify client's objectives
+step 1: Prepare a list of design objectives
+|Si.no| Objectives|
+|-----|-----------|
+|1| machine should be automatic|
+|2| machine should be portable|
+|3| machine should be user friendly|
+|4| safety|
+
+## Problem Definition 1.1
+We need to make an automatic AMBU bag that is safe, portable and user friendly.
+
+
