@@ -33,7 +33,7 @@ This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu ba
          Control) and likely adaptive mode (where each breath is triggered by the patient)
 2.	A user interface consisting of LCD screen and buttons (details are described in the "performance section")
 3.	A battery backup (approx. 45min run time)
-4.	Back up manual ventilation is possible in seconds - opening the lid of the device exposes the BVM and prevents motorised arm from pressing on 
+4.	Back up manual ventilation is possible in seconds - opening the lid of the device exposes the BVM and prevents motorized arm from pressing on 
          the bag
 5.	Alarm states including; upper and lower tidal volume alarm, main power disconnect (details are described in the "performance section")
 
