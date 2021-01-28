@@ -25,6 +25,7 @@ Ventilator capacity is improving in countries that can afford to make non-emerge
 
 ## Design:
 This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu bag, which when combined with a PEEP valve will meet most of the NHS requirements for COVID-19 ventilation treatment.
+
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/F8VUOJ4K8G23X31.jpg?raw=true)
 
 ## Operational features of this device:
@@ -38,7 +39,10 @@ This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu ba
 
 ## Sensing capability:
 1	Airway pressure.
+
 2	Airway flow rate (and breath volume).
+
 3	Motor current (used to sense mechanical end stops).
+
 4	Main DC supply voltage sense to detect supply failure.
                                                                    
