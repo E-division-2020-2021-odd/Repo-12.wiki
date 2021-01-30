@@ -1,3 +1,12 @@
+#Functions
+1. There should be a calling button for the patient.
+2. Variation in speed of pumping.
+3. Display of pressure rating.
+4. Indications of process.
+5. Speed adjustment.
+6. Holding the AMBU bag.
+7. Sense the pressure.
+ 
 # Function Tree
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/FUNCTION%20TREE.jpg?raw=true)
 
