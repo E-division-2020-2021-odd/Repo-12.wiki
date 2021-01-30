@@ -38,6 +38,5 @@ This design is based on a hand operated BVM (Bag Valve Mask) or known as Ambu ba
 3.	Motor current (used to sense mechanical end stops).
 4.	Main DC supply voltage sense to detect supply failure.
 
-## Function tree
-![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/flow.jpg?raw=true)
+
                                                                    
