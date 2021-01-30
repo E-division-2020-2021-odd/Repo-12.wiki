@@ -51,12 +51,11 @@ We need to make an automatic AMBU bag that is safe, portable and user friendly.
 We need to make an automatic AMBU bag that is built within the budget of 6000/-, the size of it should not be more than 2x2x1 feet and should not weigh more than 3kgs. the bag should be best applicable for the age group of 50-80 years.
 
 ## Establish Functions
-
-1.There should be a calling button for the patient.
-2.Variation in speed of pumping.
-3.Adjustment of pressure.
-4.It should have indications of the process.
-5.It should display pressure rating.
+1. There should be a calling button for the patient.
+2. Variation in speed of pumping.
+3. Adjustment of pressure.
+4. It should have indications of the process.
+5. It should display pressure rating.
 
 # Final Problem definition:
 Make an automatic AMBU bag which is portable, user-friendly and safe to use. This automatic AMBU bag should have a calling button to the patient. the pressure and pumping speed should be variable as per the situation, and should display the pressure rating. It should have indications of the process. But the size should not excide 2X2X1 feet and weigh around 3 kg and should not exceed the budget of 6OOO /- but this automatic AMBU bag should be suitable for the age of 5O to 8O years. 
