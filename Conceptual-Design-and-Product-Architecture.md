@@ -19,3 +19,6 @@
 3. AMBU Bag holding unit.
 4. Interface.
 5. Air flow.
+
+
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/MORPHOLOGICAL%20CHART.png?raw=true)
