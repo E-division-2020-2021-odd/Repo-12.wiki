@@ -20,7 +20,7 @@
 |-score|0|-10|-16|0|0|
 |total|23|-10|-16|+21|0|
 
-
+THE BEST CONCEPT SELECTED IS "DESIGN 3"
 
 
 
