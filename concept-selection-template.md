@@ -26,28 +26,28 @@ THE BEST CONCEPT SELECTED IS "DESIGN 3"
 |design no | objective| score given| justification|
 |----------|----------|------------|--------------|
 |1|safety|0|it is safe to use|
- |-|ease of use|0|it is easy to use|
-  |-|portability|-|due to the mechanisms,the machines becomes costly|
- |- |use of standard parts|-|the parts used becomes costly|
-|-|cost|-|due to standard parts, cost will increase|
+|1|ease of use|0|it is easy to use|
+|1|portability|-|due to the mechanisms,the machines becomes costly|
+|1 |use of standard parts|-|the parts used becomes costly|
+|1|cost|-|due to standard parts, cost will increase|
 |----------|----------|------------|--------------|
 |2|safety|0|it is safe to use|
-|-|ease of use|-|it is complex machinery|
-|-|portability|-|the machine becomes heavy|
-|-|use of standard parts|-|due to connecting rod and the compressor,the parts become costly|
-|-|cost|-|due to standard parts,cost will increase|
+|2|ease of use|-|it is complex machinery|
+|2|portability|-|the machine becomes heavy|
+|2|use of standard parts|-|due to connecting rod and the compressor,the parts become costly|
+|2|cost|-|due to standard parts,cost will increase|
 |----------|----------|------------|--------------|
 |3|safety|+|it is safe to use because compare to other designs,it feels very safe|
-|-|ease of use|+|it is easy to use|
-|-|portability|+|it is portable due to light weight parts|
-|-|use of standard parts|0|the shaft connected to dc motor is the only standard part|
-|-|cost|+|the cost is reliable|
+|3|ease of use|+|it is easy to use|
+|3|portability|+|it is portable due to light weight parts|
+|3|use of standard parts|0|the shaft connected to dc motor is the only standard part|
+|3|cost|+|the cost is reliable|
 |----------|----------|------------|--------------|
 |4|safety|0|datum|
-|-|ease of use|0|datum|
-|-|portability|0|datum|
-|-|use of standard parts|0|datum|
-|-|cost|0|datum|
+|4|ease of use|0|datum|
+|4|portability|0|datum|
+|4|use of standard parts|0|datum|
+|4|cost|0|datum|
 
 
 
