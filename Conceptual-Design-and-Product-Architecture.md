@@ -23,6 +23,8 @@
 # Morphological Chart
 
 
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/MORPHOLOGICAL%20CHART%201.png?raw=true)
+
 
 # Concept Generation
 
