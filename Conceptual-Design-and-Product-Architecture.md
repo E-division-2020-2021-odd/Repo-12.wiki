@@ -1,5 +1,6 @@
 #Functions
 |Si.no| Function|
+|-----|---------|
 |1| There should be a calling button for the patient|
 |2| Variation in speed of pumping|
 |3| Display of pressure rating|
@@ -15,6 +16,8 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/function%20clustering.jpg?raw=true)
 
 # Subsystems identified
+|Si.no| Identified sub-system|
+|-----|----------------------|
 |1| Pressure and pump speed maintaining unit.|
 |2| Display unit.|
 |3| AMBU Bag holding unit.|
