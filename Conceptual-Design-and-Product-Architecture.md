@@ -37,18 +37,15 @@
 ![design 1](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/d1.jpeg?raw=true)
 
 
-
-
 ## Concept 2
-
-
+![design 2](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/d2.jpeg?raw=true)
 
 
 ## Concept 3
-
+![design 3](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/d3.jpeg?raw=true)
 
 
 ## Concept 4
-
+![design 4](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/d4.jpeg?raw=true)
 
 
