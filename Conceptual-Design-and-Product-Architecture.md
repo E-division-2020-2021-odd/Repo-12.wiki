@@ -34,6 +34,7 @@
 
 
 ## Concept 1
+![design 1](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/d1.jpeg?raw=true)
 
 
 
