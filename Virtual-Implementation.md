@@ -11,3 +11,6 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/sprint%201.png?raw=true)
 
 ### Sprint 2-Mechanism
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/sprint%202.png?raw=true)
+
+### Sprint 3-Compression Part
