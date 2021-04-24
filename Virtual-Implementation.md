@@ -6,7 +6,7 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/1619244389197.jpg?raw=true)
 
 ## Flow Chart
-
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/flow%20chart.png?raw=true)
 
 
 ## 3D Model
