@@ -1,2 +1,3 @@
 ## Bill of Materials
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/WhatsApp%20Image%202021-04-07%20at%2010.19.07%20PM.jpeg?raw=true)
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/WhatsApp%20Image%202021-04-07%20at%2010.19.07%20PM%20(1).jpeg?raw=true)
