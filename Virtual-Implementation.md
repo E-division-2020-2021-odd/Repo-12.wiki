@@ -6,3 +6,8 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/1619244389197.jpg?raw=true)
 
 ## 3D Model
+
+### Sprint 1-Casing
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/sprint%201.png?raw=true)
+
+### Sprint 2-Mechanism
