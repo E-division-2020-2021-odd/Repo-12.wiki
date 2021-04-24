@@ -5,6 +5,10 @@
 ## Circuit Diagram
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/1619244389197.jpg?raw=true)
 
+## Flow Chart
+
+
+
 ## 3D Model
 
 ### Sprint 1-Casing
