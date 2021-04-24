@@ -14,3 +14,4 @@
 ![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/sprint%202.png?raw=true)
 
 ### Sprint 3-Compression Part
+![](https://github.com/E-division-2020-2021-odd/Repo-12/blob/main/sprint%203.png?raw=true)
